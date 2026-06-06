@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "KINO Architects - Pony Pediatric Dental Clinic - Photo 11 (Photography by Keisuke Miyamoto).jpg",
+    "creator": "準建築人手札網站 Forgemind ArchiMedia",
+    "creator_url": "https://www.flickr.com/photos/44343967@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/44343967@N00/11509137833",
+    "source": "flickr"
+  },
+  "doctor": {
+    "src": "assets/img/doctor.jpg",
+    "title": "Dentist advertisement",
+    "creator": "21limited",
+    "creator_url": "https://www.flickr.com/photos/69451390@N02",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/69451390@N02/7995919325",
+    "source": "flickr"
+  },
+  "before": {
+    "src": "assets/img/before.jpg",
+    "title": "my pumpkin has a bad case of halitosis",
+    "creator": "woodleywonderworks",
+    "creator_url": "https://www.flickr.com/photos/73645804@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/73645804@N00/2056344598",
+    "source": "flickr"
+  },
+  "after": {
+    "src": "assets/img/after.jpg",
+    "title": "Smirk Teeth Whitening Powder",
+    "creator": "electricteeth",
+    "creator_url": "https://www.flickr.com/photos/156498286@N05",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/156498286@N05/47971945647",
+    "source": "flickr"
+  },
+  "service1": {
+    "src": "assets/img/service1.jpg",
+    "title": "caretaking",
+    "creator": "Muffet",
+    "creator_url": "https://www.flickr.com/photos/53133240@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/53133240@N00/5017676948",
+    "source": "flickr"
+  },
+  "service2": {
+    "src": "assets/img/service2.jpg",
+    "title": "NMCSD Immediate Jaw Reconstruction Surgery",
+    "creator": "NavyMedicine",
+    "creator_url": "https://www.flickr.com/photos/61270229@N05",
+    "license": "pdm",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/61270229@N05/50672966511",
+    "source": "flickr"
+  }
+}
